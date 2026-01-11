@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Tijeshhh❤️ From Guess who🌚</title>
+
+<style>
+    body {
+        margin: 0; padding: 0;
+        font-family: "Poppins", sans-serif;
+        background: #ffe6f4;
+        text-align: center;
+    }
+
+    .page {
+        display: none;
+        padding: 40px 10px;
+    }
+
+    .active { display: block; }
+
+    h1 {
+        font-size: 30px;
+        color: #ff6fa8;
+        margin-bottom: 25px;
+        padding: 20px;
+    }
+
+    button {
+        background: #ff6fa8;
+        border: none;
+        padding: 12px 25px;
+        border-radius: 20px;
+        color: white;
+        font-size: 18px;
+        margin: 10px;
+        cursor: pointer;
+    }
+
+    h2 {
+        font-size: 32px;
+        color: #ff6fa8;
+        margin-bottom: 25px;
+    }
+
+    .gallery {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+        margin-top: 20px;
+    }
+
+    .card {
+        width: 170px;
+        height: 260px;
+        perspective: 900px;
+    }
+
+    .inner {
+        width: 100%;
+        height: 100%;
+        position: relative;
+        transition: transform 0.9s;
+        transform-style: preserve-3d;
+    }
+
+    .card.flipped .inner {
+        transform: rotateY(180deg);
+    }
+
+    .front, .back {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        border-radius: 15px;
+        backface-visibility: hidden;
+        box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+        background: white;
+        overflow: hidden;
+        border: 3px dashed #ffb6d9;
+        padding: 12px;
+        box-sizing: border-box;
+    }
+
+    .front {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #ffe0f0;
+    }
+
+    .front p {
+        font-size: 15px;
+        color: #ff5fa2;
+        font-weight: 600;
+        line-height: 20px;
+    }
+
+    .back {
+        transform: rotateY(180deg);
+        background: #fff8fd;
+    }
+
+    .back img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+
+    .msg {
+        margin-top: 8px;
+        font-size: 14px;
+        color: #ff4e8f;
+    }
+
+    .emoji {
+        position: absolute;
+        font-size: 22px;
+        opacity: 0;
+        animation: floatUp 2.6s ease-out forwards;
+    }
+
+    @keyframes floatUp {
+        0% { opacity: 0; transform: translateY(0) scale(0.6); }
+        20% { opacity: 1; transform: translateY(-10px) scale(1); }
+        100% { opacity: 0; transform: translateY(-55px) scale(1.2); }
+    }
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div id="page1" class="page active">
+    <h1>Who wants to see their surprise🌝</h1>
+    <button onclick="goIn()">Me🙈</button>
+    <button onclick="heartBreak()">Ofc me😝</button>
+    <p id="noMsg" style="margin-top:20px; font-size:18px; color:#ff5fa2;"></p>
+</div>
+
+<!-- PAGE 2 -->
+<div id="page2" class="page">
+    <h2>For Tijeshhh❤️</h2>
+
+    <audio id="bgm" src="song1.mp3" playsinline></audio>
+
+    <div class="gallery">
+
+        <!-- 1 -->
+        <div class="card" onclick="flipCard(this, ['💋','✨','🌸','💗','🫂'])">
+            <div class="inner">
+                <div class="front">
+                    <p>This was the moment I realised even a bunch of roses looks dull next to you.</p>
+                </div>
+                <div class="back">
+                    <img src="pic1.jpeg">
+                    <p class="msg">First Flower moment with you💛</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="card" onclick="flipCard(this, ['💋','💗','🌸','✨'])">
+            <div class="inner">
+                <div class="front">
+                    <p>Date to be cherished for a lifetime 🙈</p>
+                </div>
+                <div class="back">
+                    <img src="pic2.jpeg">
+                    <p class="msg">To be loved loudly 🧿</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="card" onclick="flipCard(this, ['❤️','💋','🌸','🫂'])">
+            <div class="inner">
+                <div class="front">
+                    <p>Moment made to love and giggle😭</p>
+                </div>
+                <div class="back">
+                    <img src="pic3.jpeg">
+                    <p class="msg">Your hugs = home 🤍</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="card" onclick="flipCard(this, ['💋','🌸','✨','💗'])">
+            <div class="inner">
+                <div class="front">
+                    <p>Even in shadows, we look like a love story the world can’t ignore.</p>
+                </div>
+                <div class="back">
+                    <img src="pic4.jpeg">
+                    <p class="msg">Our cutest silhouette ✨</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="card" onclick="flipCard(this, ['💗','✨','🌸'])">
+            <div class="inner">
+                <div class="front">
+                    <p>You smiling with those roses? That’s a memory I want to grow old remembering.</p>
+                </div>
+                <div class="back">
+                    <img src="pic5.jpeg">
+                    <p class="msg">Flowers gonna remind you from now🌸</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="card" onclick="flipCard(this, ['✨','🫂','💋'])">
+            <div class="inner">
+                <div class="front">
+                    <p>Silliest days yet hard memories🌚</p>
+                </div>
+                <div class="back">
+                    <img src="pic6.jpeg">
+                    <p class="msg">Trippin w love??😭</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 7 -->
+        <div class="card" onclick="flipCard(this, ['🌸','💋','✨'])">
+            <div class="inner">
+                <div class="front">
+                    <p>I thought that I was dreaming when you said you love me.</p>
+                </div>
+                <div class="back">
+                    <img src="pic7.jpeg">
+                    <p class="msg">Cutest B&W of us💗</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 8 -->
+        <div class="card" onclick="flipCard(this, ['💗','✨','❤️'])">
+            <div class="inner">
+                <div class="front">
+                    <p>Hand in hand, don’t ever let go ✋🏻</p>
+                </div>
+                <div class="back">
+                    <img src="pic8.jpeg">
+                    <p class="msg">Holding hands >>> ❤️</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 9 -->
+        <div class="card" onclick="flipCard(this, ['💋','🌸','❤️'])">
+            <div class="inner">
+                <div class="front">
+                    <p>In this world, it’s just us. 🤍</p>
+                </div>
+                <div class="back">
+                    <img src="pic9.jpeg">
+                    <p class="msg">Our little shadow moment🤍</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 10 -->
+        <div class="card" onclick="flipCard(this, ['💋','💗','✨'])">
+            <div class="inner">
+                <div class="front">
+                    <p>If safety had a shape, a feeling, a moment, it would be this hug.</p>
+                </div>
+                <div class="back">
+                    <img src="pic10.jpeg">
+                    <p class="msg">Hug we couldn't forget right?😭</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script>
+function goIn() {
+    document.getElementById("page1").classList.remove("active");
+    document.getElementById("page2").classList.add("active");
+}
+
+function heartBreak() {
+    document.getElementById("noMsg").innerText = "Aww you broke my heart 💔😭";
+}
+
+let bgm = document.getElementById("bgm");
+let songStarted = false;
+
+function flipCard(card, emojis) {
+
+    card.classList.toggle("flipped");
+
+    if (!songStarted) {
+        bgm.play().catch(()=>{ bgm.play(); });
+        songStarted = true;
+    }
+
+    // emoji animation
+    for (let i = 0; i < 5; i++) {
+        let e = document.createElement("div");
+        e.className = "emoji";
+        e.innerHTML = emojis[Math.floor(Math.random() * emojis.length)];
+
+        let angle = Math.random() * 2 * Math.PI;
+        let distance = 40 + Math.random() * 40;
+
+        let cardCenterX = card.offsetLeft + card.offsetWidth / 2;
+        let cardCenterY = card.offsetTop + card.offsetHeight / 2;
+
+        e.style.left = (cardCenterX + distance * Math.cos(angle)) + "px";
+        e.style.top = (cardCenterY + distance * Math.sin(angle)) + "px";
+
+        e.style.fontSize = (20 + Math.random() * 10) + "px";
+        e.style.animationDelay = (Math.random() * 0.3) + "s";
+
+        document.body.appendChild(e);
+        setTimeout(() => e.remove(), 2600);
+    }
+}
+</script>
+
+</body>
+</html>
